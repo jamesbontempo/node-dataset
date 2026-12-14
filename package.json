@@ -39,7 +39,7 @@
     "boolean-parser": "0.0.2",
     "mongodb": "^7.1.0",
     "mysql": "^2.18.1",
-    "node-html-parser": "^7.0.2",
+    "node-html-parser": "^9.0.22",
     "xlsx": "file:vendor/xlsx-0.20.2.tgz"
   },
   "bundleDependencies": [
